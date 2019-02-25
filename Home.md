@@ -1,0 +1,1 @@
+Welcome to the Classifier wiki, here you can talk about every thing related to the project.
